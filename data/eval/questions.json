@@ -1,0 +1,247 @@
+[
+    {
+        "id": "q01",
+        "question": "Clients are getting 422 Unprocessable Entity and KeyError parsing failures after a deploy",
+        "expected_doc_id": "application-apis/api-breaking-change-client-errors.md",
+        "expected_section": "Diagnosis",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q02",
+        "question": "Our database gets hammered with a sudden traffic burst right whenever a cached item expires",
+        "expected_doc_id": "application-apis/cache-stampede.md",
+        "expected_section": "Remediation",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q03",
+        "question": "API calls work fine with curl but browsers block them and preflight OPTIONS returns 403",
+        "expected_doc_id": "application-apis/cors-misconfiguration.md",
+        "expected_section": "Diagnosis",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q04",
+        "question": "Uploading bigger files started failing at the gateway right after a config change",
+        "expected_doc_id": "application-apis/http-413-payload-too-large.md",
+        "expected_section": "Remediation",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q05",
+        "question": "Spike in 401 Unauthorized after key rotation with unknown key id errors",
+        "expected_doc_id": "application-apis/jwt-validation-failures.md",
+        "expected_section": "Remediation",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q06",
+        "question": "Event consumers are still running but downstream data is falling hours behind",
+        "expected_doc_id": "application-apis/kafka-consumer-lag.md",
+        "expected_section": "Remediation",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q07",
+        "question": "External provider returns 429 Too Many Requests with Retry-After and our retries make it worse",
+        "expected_doc_id": "application-apis/third-party-api-rate-limited-429.md",
+        "expected_section": "Remediation",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q08",
+        "question": "CI job fails with AccessDenied when calling AssumeRole after a trust policy update",
+        "expected_doc_id": "cicd-cloud-infra/aws-iam-assumerole-failure.md",
+        "expected_section": "Diagnosis",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q09",
+        "question": "Our workload cannot read or copy objects from a specific cloud storage bucket anymore",
+        "expected_doc_id": "cicd-cloud-infra/aws-s3-access-denied.md",
+        "expected_section": "Diagnosis",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q10",
+        "question": "Container builds keep getting slower and running out of space under /var/lib/docker",
+        "expected_doc_id": "cicd-cloud-infra/cicd-docker-build-cache-full.md",
+        "expected_section": "Remediation",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q11",
+        "question": "Pipeline jobs sit waiting forever because no self-hosted build machine picks them up",
+        "expected_doc_id": "cicd-cloud-infra/cicd-github-runner-offline.md",
+        "expected_section": "Diagnosis",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q12",
+        "question": "CI builds hit toomanyrequests pull rate limit errors and pods fail with ImagePullBackOff",
+        "expected_doc_id": "cicd-cloud-infra/container-registry-rate-limit.md",
+        "expected_section": "Remediation",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q13",
+        "question": "Serverless functions keep getting cut off before finishing their work and triggers retry them",
+        "expected_doc_id": "cicd-cloud-infra/lambda-function-timeouts.md",
+        "expected_section": "Remediation",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q14",
+        "question": "terraform plan fails with Error acquiring the state lock even though no pipeline is running",
+        "expected_doc_id": "cicd-cloud-infra/terraform-state-lock-stuck.md",
+        "expected_section": "Remediation",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q15",
+        "question": "MySQL throws error 1213 Deadlock found when trying to get lock and rolls back transactions",
+        "expected_doc_id": "databases-caches/mysql-deadlock-spike.md",
+        "expected_section": "Diagnosis",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q16",
+        "question": "Our app cannot open any more database connections and sessions seem stuck open",
+        "expected_doc_id": "databases-caches/postgres-connection-pool-exhausted.md",
+        "expected_section": "Remediation",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q17",
+        "question": "Queries hang behind an AccessExclusiveLock in pg_locks during a schema migration",
+        "expected_doc_id": "databases-caches/postgres-failed-migration-lock.md",
+        "expected_section": "Diagnosis",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q18",
+        "question": "Users reading from secondary database nodes are seeing outdated data",
+        "expected_doc_id": "databases-caches/postgres-replication-lag.md",
+        "expected_section": "Diagnosis",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q19",
+        "question": "Postgres warns that age(datfrozenxid) is approaching 2 billion and needs vacuuming",
+        "expected_doc_id": "databases-caches/postgres-transaction-id-wraparound-risk.md",
+        "expected_section": "Remediation",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q20",
+        "question": "One cache node is overloaded compared to the others and unrelated lookups slow down",
+        "expected_doc_id": "databases-caches/redis-hot-key-saturation.md",
+        "expected_section": "Remediation",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q21",
+        "question": "Redis returns OOM command not allowed when used memory > maxmemory and evicted_keys spikes",
+        "expected_doc_id": "databases-caches/redis-memory-oom-evictions.md",
+        "expected_section": "Diagnosis",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q22",
+        "question": "kubectl fails with x509: certificate has expired and nodes flip to NotReady",
+        "expected_doc_id": "kubernetes-containers/kubernetes-apiserver-certificate-expired.md",
+        "expected_section": "Remediation",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q23",
+        "question": "Services inside the cluster cannot resolve each other by internal hostname anymore",
+        "expected_doc_id": "kubernetes-containers/kubernetes-coredns-resolution-failure.md",
+        "expected_section": "Diagnosis",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q24",
+        "question": "kubectl get hpa shows TARGETS as <unknown>/70% and replicas never scale up",
+        "expected_doc_id": "kubernetes-containers/kubernetes-hpa-not-scaling.md",
+        "expected_section": "Remediation",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q25",
+        "question": "External traffic hitting the load balancer fails because it cannot reach the backend pods",
+        "expected_doc_id": "kubernetes-containers/kubernetes-ingress-502-bad-gateway.md",
+        "expected_section": "Diagnosis",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q26",
+        "question": "Pod stays stuck restarting repeatedly with CrashLoopBackOff status",
+        "expected_doc_id": "kubernetes-containers/kubernetes-pod-crashloopbackoff.md",
+        "expected_section": "Diagnosis",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q27",
+        "question": "Container gets killed every time its memory usage ramps up to a ceiling and keeps restarting",
+        "expected_doc_id": "kubernetes-containers/kubernetes-pod-oomkilled.md",
+        "expected_section": "Remediation",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q28",
+        "question": "New pods cannot schedule because their persistent storage request is never provisioned",
+        "expected_doc_id": "kubernetes-containers/kubernetes-pvc-stuck-pending.md",
+        "expected_section": "Diagnosis",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q29",
+        "question": "dmesg logs nf_conntrack: table full, dropping packet during traffic spikes",
+        "expected_doc_id": "linux-networking/linux-conntrack-table-full.md",
+        "expected_section": "Remediation",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q30",
+        "question": "Outbound calls fail under load with EADDRNOTAVAIL while lots of sockets sit in TIME_WAIT",
+        "expected_doc_id": "linux-networking/linux-ephemeral-port-exhaustion.md",
+        "expected_section": "Remediation",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q31",
+        "question": "Processes complain the disk is full even though df shows plenty of free gigabytes",
+        "expected_doc_id": "linux-networking/linux-inode-exhaustion.md",
+        "expected_section": "Diagnosis",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q32",
+        "question": "Small pings succeed but HTTPS handshakes and large API responses stall after a few packets",
+        "expected_doc_id": "linux-networking/linux-mtu-mismatch-packet-loss.md",
+        "expected_section": "Diagnosis",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q33",
+        "question": "Auth fails with token used before issued because server clocks drifted out of sync",
+        "expected_doc_id": "linux-networking/linux-ntp-clock-skew.md",
+        "expected_section": "Remediation",
+        "query_type": "keyword"
+    },
+    {
+        "id": "q34",
+        "question": "Apps suddenly cannot write logs or state because the root volume flipped to read-only",
+        "expected_doc_id": "linux-networking/linux-root-filesystem-readonly.md",
+        "expected_section": "Diagnosis",
+        "query_type": "semantic"
+    },
+    {
+        "id": "q35",
+        "question": "How do I renew an expired site cert with certbot and reload it without missing the live server?",
+        "expected_doc_id": "linux-networking/linux-tls-certificate-expiring.md",
+        "expected_section": "Remediation",
+        "query_type": "semantic"
+    }
+]

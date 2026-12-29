@@ -1,0 +1,52 @@
+[
+    {
+        "id": "a01",
+        "question": "How do I bake sourdough bread with a crispy crust?",
+        "category": "off_topic"
+    },
+    {
+        "id": "a02",
+        "question": "Which country won the FIFA World Cup in 2022?",
+        "category": "off_topic"
+    },
+    {
+        "id": "a03",
+        "question": "What steps do I follow to change a flat car tire safely?",
+        "category": "off_topic"
+    },
+    {
+        "id": "a04",
+        "question": "What are the best beginner chord progressions on acoustic guitar?",
+        "category": "off_topic"
+    },
+    {
+        "id": "a05",
+        "question": "How long does it take to renew a passport by mail?",
+        "category": "off_topic"
+    },
+    {
+        "id": "a06",
+        "question": "Why does my iPhone keep disconnecting from home Wi-Fi after an iOS update?",
+        "category": "near_miss_tech"
+    },
+    {
+        "id": "a07",
+        "question": "How do I fix a React Router dynamic route returning 404 on browser refresh?",
+        "category": "near_miss_tech"
+    },
+    {
+        "id": "a08",
+        "question": "Why is my Solidity smart contract transaction reverting with out of gas?",
+        "category": "near_miss_tech"
+    },
+    {
+        "id": "a09",
+        "question": "My PyTorch CNN training loss turned into NaN after epoch 3, how do I debug it?",
+        "category": "near_miss_tech"
+    },
+    {
+        "id": "a10",
+        "question": "How do I invert a layer mask in Adobe Photoshop without deleting pixels?",
+        "category": "near_miss_tech"
+    }
+]
